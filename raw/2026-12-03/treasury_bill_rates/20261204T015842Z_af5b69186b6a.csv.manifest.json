@@ -1,0 +1,8 @@
+{
+  "byte_count": 19087,
+  "path": "treasury_bill_rates/20261204T015842Z_af5b69186b6a.csv",
+  "retrieved_at": "2026-12-04T01:58:42.164763+00:00",
+  "sha256": "af5b69186b6a2e1dc8a6a22c6a481e66709bfed733cf72918126e30834489b11",
+  "source_id": "treasury_bill_rates",
+  "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_bill_rates&field_tdr_date_value=2026&_format=csv"
+}
