@@ -1,0 +1,20 @@
+{
+ "effective_date": "2026-12-14",
+ "iorb": {
+  "announced_at": "2026-09-16T14:00",
+  "effective_date": "2026-09-17",
+  "implementation_note_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a1.htm",
+  "rate_percent": 3.9,
+  "source": "fed-iorb-announcements",
+  "table_sha256": "793c5a8234053b1bc2dc7538c5e6cdac81799418744d4eee83f8cc07cb7d536b"
+ },
+ "payload": "{ \"refRates\": [ { \"effectiveDate\": \"2026-12-14\", \"type\": \"SOFR\" ,\"percentRate\": 4.14 ,\"percentPercentile1\": 4.09 ,\"percentPercentile25\": 4.12 ,\"percentPercentile75\": 4.19 ,\"percentPercentile99\": 4.22 ,\"revisionIndicator\": \"\" } ] }",
+ "publication_instant": "2026-12-15T08:00:00-05:00",
+ "retrieved_at": "2026-12-15T14:38:58.169614+00:00",
+ "revision_indicator": "",
+ "revision_instant": "2026-12-15T14:30:00-05:00",
+ "sha256": "0a7f236792c247bd18b5bbdd048f4a77c1c48ad2630aa8b6ee6b8dda80e89b25",
+ "sofr_percent": 4.14,
+ "url": "https://markets.newyorkfed.org/api/rates/secured/sofr/search.json?startDate=2026-12-14&endDate=2026-12-14&type=rate",
+ "version": 1
+}
