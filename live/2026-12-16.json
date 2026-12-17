@@ -1,0 +1,1387 @@
+{
+ "baselines": {
+  "calendar_climatology": {
+   "forecasts": {
+    "1": {
+     "+10bp": 0.057692307692307696,
+     "+5bp": 0.1346153846153846
+    },
+    "2": {
+     "+10bp": 0.02062975027144408,
+     "+5bp": 0.05971769815418024
+    },
+    "3": {
+     "+10bp": 0.02062975027144408,
+     "+5bp": 0.05971769815418024
+    },
+    "4": {
+     "+10bp": 0.02062975027144408,
+     "+5bp": 0.05971769815418024
+    },
+    "5": {
+     "+10bp": 0.02062975027144408,
+     "+5bp": 0.05971769815418024
+    }
+   }
+  },
+  "leap_calendar_climatology": {
+   "forecasts": {
+    "1": {
+     "leap": 0.16346153846153846
+    },
+    "2": {
+     "leap": 0.0674279499728113
+    },
+    "3": {
+     "leap": 0.07290533188248095
+    },
+    "4": {
+     "leap": 0.07457811649428416
+    },
+    "5": {
+     "leap": 0.07026143790849673
+    }
+   }
+  },
+  "leap_persistence_logistic": {
+   "forecasts": {
+    "1": {
+     "leap": 0.10142519881654521
+    },
+    "2": {
+     "leap": 0.09219715405771088
+    },
+    "3": {
+     "leap": 0.1048031472230907
+    },
+    "4": {
+     "leap": 0.09600657307977857
+    },
+    "5": {
+     "leap": 0.08949206753529454
+    }
+   }
+  },
+  "persistence_logistic": {
+   "forecasts": {
+    "1": {
+     "+10bp": 0.05487335521363719,
+     "+5bp": 0.1841201088860547
+    },
+    "2": {
+     "+10bp": 0.04282120986960638,
+     "+5bp": 0.1663000760942186
+    },
+    "3": {
+     "+10bp": 0.0409542982949462,
+     "+5bp": 0.13867861553321004
+    },
+    "4": {
+     "+10bp": 0.04841846371183796,
+     "+5bp": 0.15513461999894065
+    },
+    "5": {
+     "+10bp": 0.048242969461708134,
+     "+5bp": 0.15491399533706773
+    }
+   }
+  }
+ },
+ "chain": {
+  "prev_commit": "08ca89c514aa726cced269539c08fc958e68ad60",
+  "prev_date": "2026-12-03",
+  "prev_sha256": "f777dc16c1142e438fdf997b568fa8d72e7b7979866492628b2cd79c76f0c10b"
+ },
+ "code": {
+  "pinned_sha": "6d95ebb93db369892b2ee46b30b5e87ddb2e63e2",
+  "sha": "6d95ebb93db369892b2ee46b30b5e87ddb2e63e2"
+ },
+ "decision_day": "2026-12-16",
+ "decision_instant": "2026-12-16T18:00:00-05:00",
+ "distributions": {
+  "levels": [
+   0.05,
+   0.25,
+   0.5,
+   0.75,
+   0.95
+  ],
+  "persistence": {
+   "quantiles_bps": {
+    "1": [
+     1.9999999999999574,
+     4.0000000000000036,
+     4.999999999999982,
+     5.999999999999961,
+     8.999999999999986
+    ],
+    "2": [
+     1.9999999999999574,
+     4.0000000000000036,
+     4.999999999999982,
+     5.999999999999961,
+     8.999999999999986
+    ],
+    "3": [
+     1.9999999999999574,
+     4.0000000000000036,
+     4.999999999999982,
+     5.999999999999961,
+     8.999999999999986
+    ],
+    "4": [
+     1.9999999999999574,
+     4.0000000000000036,
+     4.999999999999982,
+     5.999999999999961,
+     8.999999999999986
+    ],
+    "5": [
+     1.9999999999999574,
+     4.0000000000000036,
+     4.999999999999982,
+     5.999999999999961,
+     8.999999999999986
+    ]
+   }
+  },
+  "published": {
+   "declaration_sha256": {
+    "1": "6e48bc40a6eb16c50acc28b682e3fa40bc889a04a63992d72ccf10eaa7b28c9e",
+    "2": "c62c6d0ccf296946d8dceafb2089ab3829459e0b0738a914141cd74d81470d41",
+    "3": "285a77265d0f3abaae3da8f7428620d31fe54574b77c68d05deb6de71c9a7d12",
+    "4": "5a7e88f9c70cb9a81b73dc26baf9fa62d4095932c30bed8320201954fbc8c1a7",
+    "5": "f85090e5645a958d2af0f73dc4d990acd8e556ed096cfeb9e30a71208fea6f28"
+   },
+   "quantiles_bps": {
+    "1": [
+     -1.783502062344161,
+     0.8308098694529918,
+     1.3524363347650947,
+     4.247824045845461,
+     13.725677915772291
+    ],
+    "2": [
+     -1.974309158051391,
+     1.3630162165231203,
+     1.7039198770115285,
+     4.482967596283171,
+     14.146555175862595
+    ],
+    "3": [
+     -2.625451937115847,
+     1.3630162165231203,
+     1.7039198770115285,
+     4.482967596283171,
+     14.79769795492705
+    ],
+    "4": [
+     -3.0082926219950545,
+     1.3630162165231203,
+     1.7039198770115285,
+     4.482967596283171,
+     15.180538639806258
+    ],
+    "5": [
+     -2.9647426950459357,
+     1.3630162165231203,
+     1.7039198770115285,
+     4.482967596283171,
+     15.13698871285714
+    ]
+   },
+   "records": {
+    "1": "docs/runs/compare_persistence_vs_gbm_conformal_pid_nested_funding_crps.json",
+    "2": "docs/runs/pressure_model_v1_h2.json",
+    "3": "docs/runs/pressure_model_v1_h3.json",
+    "4": "docs/runs/pressure_model_v1_h4.json",
+    "5": "docs/runs/pressure_model_v1_h5.json"
+   }
+  },
+  "published_v2": {
+   "declaration_sha256": {
+    "1": "428de0190daba64b8d1154e725096570418bd7494346a148aa4e042eb6f0879f"
+   },
+   "quantiles_bps": {
+    "1": [
+     -1.7241253536590913,
+     -0.13083167968322484,
+     0.6692467206657703,
+     9.198268657994706,
+     15.147971066301112
+    ]
+   },
+   "records": {
+    "1": "docs/runs/pressure_model_v2_distribution_h1.json"
+   }
+  }
+ },
+ "environment": {
+  "lock_sha256": "80fd364df301d3a5235e824fe410a9ff614534b8246700d5a49d2ea1fd973902",
+  "packages": {
+   "cloudpickle": "3.1.2",
+   "joblib": "1.6.0",
+   "narwhals": "2.26.0",
+   "numpy": "2.4.6",
+   "scikit-learn": "1.9.1",
+   "scipy": "1.17.1",
+   "threadpoolctl": "3.7.0"
+  },
+  "python": "3.11.16",
+  "runner": "ubuntu-24.04"
+ },
+ "field_flags": {
+  "basis": {
+   "age_hours": "hours from the declared instant of the observation behind the value to the decision instant; null for a calendar column",
+   "carried": "true for a weekly value carried on a later panel row than its own print",
+   "imputed": "true when the cell read is a hole at that row; a model fills it from its training mean or refuses it",
+   "latest_public": "true when no later row than the one read was observable at the decision instant (a calendar or scheduled read: it is read at the scored row)"
+  },
+  "horizons": {
+   "1": {
+    "days_to_month_end": {
+     "age_hours": null,
+     "carried": false,
+     "fields": [],
+     "imputed": false,
+     "kind": "calendar",
+     "latest_public": true,
+     "read_date": "2026-12-17",
+     "rows_before_scored": 0
+    },
+    "quarter_end": {
+     "age_hours": null,
+     "carried": false,
+     "fields": [],
+     "imputed": false,
+     "kind": "calendar",
+     "latest_public": true,
+     "read_date": "2026-12-17",
+     "rows_before_scored": 0
+    },
+    "reserve_balances": {
+     "age_hours": 49.5,
+     "carried": true,
+     "fields": [
+      "fred_macro_latest_vintage.WRESBAL"
+     ],
+     "imputed": false,
+     "kind": "observed",
+     "latest_public": true,
+     "read_date": "2026-12-11",
+     "rows_before_scored": 4
+    },
+    "sofr_p25": {
+     "age_hours": 3.0,
+     "carried": false,
+     "fields": [
+      "nyfed_sofr.SOFR_p25"
+     ],
+     "imputed": false,
+     "kind": "observed",
+     "latest_public": true,
+     "read_date": "2026-12-15",
+     "rows_before_scored": 2
+    },
+    "sofr_p75": {
+     "age_hours": 3.0,
+     "carried": false,
+     "fields": [
+      "nyfed_sofr.SOFR_p75"
+     ],
+     "imputed": false,
+     "kind": "observed",
+     "latest_public": true,
+     "read_date": "2026-12-15",
+     "rows_before_scored": 2
+    },
+    "sofr_volume": {
+     "age_hours": 3.0,
+     "carried": false,
+     "fields": [
+      "nyfed_sofr.SOFR_volume"
+     ],
+     "imputed": false,
+     "kind": "observed",
+     "latest_public": true,
+     "read_date": "2026-12-15",
+     "rows_before_scored": 2
+    },
+    "spread_bps": {
+     "age_hours": 3.0,
+     "carried": false,
+     "fields": [
+      "fred_macro_latest_vintage.IOER",
+      "fred_macro_latest_vintage.IORB",
+      "nyfed_sofr.SOFR"
+     ],
+     "imputed": false,
+     "kind": "observed",
+     "latest_public": true,
+     "read_date": "2026-12-15",
+     "rows_before_scored": 2
+    },
+    "tax_date": {
+     "age_hours": null,
+     "carried": false,
+     "fields": [],
+     "imputed": false,
+     "kind": "calendar",
+     "latest_public": true,
+     "read_date": "2026-12-17",
+     "rows_before_scored": 0
+    },
+    "tbill_13w": {
+     "age_hours": 1.5,
+     "carried": false,
+     "fields": [
+      "treasury_bill_rates.tbill_13w_coupon_equivalent"
+     ],
+     "imputed": false,
+     "kind": "observed",
+     "latest_public": true,
+     "read_date": "2026-12-16",
+     "rows_before_scored": 1
+    },
+    "tbill_4w": {
+     "age_hours": 1.5,
+     "carried": false,
+     "fields": [
+      "treasury_bill_rates.tbill_4w_coupon_equivalent"
+     ],
+     "imputed": false,
+     "kind": "observed",
+     "latest_public": true,
+     "read_date": "2026-12-16",
+     "rows_before_scored": 1
+    },
+    "tga": {
+     "age_hours": 49.5,
+     "carried": true,
+     "fields": [
+      "fred_macro_latest_vintage.WTREGEN"
+     ],
+     "imputed": false,
+     "kind": "observed",
+     "latest_public": true,
+     "read_date": "2026-12-11",
+     "rows_before_scored": 4
+    },
+    "treasury_settlement": {
+     "age_hours": 3.0,
+     "carried": false,
+     "fields": [
+      "treasury_auctions.treasury_settlement"
+     ],
+     "imputed": false,
+     "kind": "scheduled",
+     "latest_public": true,
+     "read_date": "2026-12-17",
+     "rows_before_scored": 0
+    }
+   },
+   "2": {
+    "days_to_month_end": {
+     "age_hours": null,
+     "carried": false,
+     "fields": [],
+     "imputed": false,
+     "kind": "calendar",
+     "latest_public": true,
+     "read_date": "2026-12-18",
+     "rows_before_scored": 0
+    },
+    "quarter_end": {
+     "age_hours": null,
+     "carried": false,
+     "fields": [],
+     "imputed": false,
+     "kind": "calendar",
+     "latest_public": true,
+     "read_date": "2026-12-18",
+     "rows_before_scored": 0
+    },
+    "reserve_balances": {
+     "age_hours": 49.5,
+     "carried": true,
+     "fields": [
+      "fred_macro_latest_vintage.WRESBAL"
+     ],
+     "imputed": false,
+     "kind": "observed",
+     "latest_public": true,
+     "read_date": "2026-12-11",
+     "rows_before_scored": 5
+    },
+    "sofr_p25": {
+     "age_hours": 3.0,
+     "carried": false,
+     "fields": [
+      "nyfed_sofr.SOFR_p25"
+     ],
+     "imputed": false,
+     "kind": "observed",
+     "latest_public": true,
+     "read_date": "2026-12-15",
+     "rows_before_scored": 3
+    },
+    "sofr_p75": {
+     "age_hours": 3.0,
+     "carried": false,
+     "fields": [
+      "nyfed_sofr.SOFR_p75"
+     ],
+     "imputed": false,
+     "kind": "observed",
+     "latest_public": true,
+     "read_date": "2026-12-15",
+     "rows_before_scored": 3
+    },
+    "sofr_volume": {
+     "age_hours": 3.0,
+     "carried": false,
+     "fields": [
+      "nyfed_sofr.SOFR_volume"
+     ],
+     "imputed": false,
+     "kind": "observed",
+     "latest_public": true,
+     "read_date": "2026-12-15",
+     "rows_before_scored": 3
+    },
+    "spread_bps": {
+     "age_hours": 3.0,
+     "carried": false,
+     "fields": [
+      "fred_macro_latest_vintage.IOER",
+      "fred_macro_latest_vintage.IORB",
+      "nyfed_sofr.SOFR"
+     ],
+     "imputed": false,
+     "kind": "observed",
+     "latest_public": true,
+     "read_date": "2026-12-15",
+     "rows_before_scored": 3
+    },
+    "tax_date": {
+     "age_hours": null,
+     "carried": false,
+     "fields": [],
+     "imputed": false,
+     "kind": "calendar",
+     "latest_public": true,
+     "read_date": "2026-12-18",
+     "rows_before_scored": 0
+    },
+    "tbill_13w": {
+     "age_hours": 1.5,
+     "carried": false,
+     "fields": [
+      "treasury_bill_rates.tbill_13w_coupon_equivalent"
+     ],
+     "imputed": false,
+     "kind": "observed",
+     "latest_public": true,
+     "read_date": "2026-12-16",
+     "rows_before_scored": 2
+    },
+    "tbill_4w": {
+     "age_hours": 1.5,
+     "carried": false,
+     "fields": [
+      "treasury_bill_rates.tbill_4w_coupon_equivalent"
+     ],
+     "imputed": false,
+     "kind": "observed",
+     "latest_public": true,
+     "read_date": "2026-12-16",
+     "rows_before_scored": 2
+    },
+    "tga": {
+     "age_hours": 49.5,
+     "carried": true,
+     "fields": [
+      "fred_macro_latest_vintage.WTREGEN"
+     ],
+     "imputed": false,
+     "kind": "observed",
+     "latest_public": true,
+     "read_date": "2026-12-11",
+     "rows_before_scored": 5
+    }
+   },
+   "3": {
+    "days_to_month_end": {
+     "age_hours": null,
+     "carried": false,
+     "fields": [],
+     "imputed": false,
+     "kind": "calendar",
+     "latest_public": true,
+     "read_date": "2026-12-21",
+     "rows_before_scored": 0
+    },
+    "quarter_end": {
+     "age_hours": null,
+     "carried": false,
+     "fields": [],
+     "imputed": false,
+     "kind": "calendar",
+     "latest_public": true,
+     "read_date": "2026-12-21",
+     "rows_before_scored": 0
+    },
+    "reserve_balances": {
+     "age_hours": 49.5,
+     "carried": true,
+     "fields": [
+      "fred_macro_latest_vintage.WRESBAL"
+     ],
+     "imputed": false,
+     "kind": "observed",
+     "latest_public": true,
+     "read_date": "2026-12-11",
+     "rows_before_scored": 6
+    },
+    "sofr_p25": {
+     "age_hours": 3.0,
+     "carried": false,
+     "fields": [
+      "nyfed_sofr.SOFR_p25"
+     ],
+     "imputed": false,
+     "kind": "observed",
+     "latest_public": true,
+     "read_date": "2026-12-15",
+     "rows_before_scored": 4
+    },
+    "sofr_p75": {
+     "age_hours": 3.0,
+     "carried": false,
+     "fields": [
+      "nyfed_sofr.SOFR_p75"
+     ],
+     "imputed": false,
+     "kind": "observed",
+     "latest_public": true,
+     "read_date": "2026-12-15",
+     "rows_before_scored": 4
+    },
+    "sofr_volume": {
+     "age_hours": 3.0,
+     "carried": false,
+     "fields": [
+      "nyfed_sofr.SOFR_volume"
+     ],
+     "imputed": false,
+     "kind": "observed",
+     "latest_public": true,
+     "read_date": "2026-12-15",
+     "rows_before_scored": 4
+    },
+    "spread_bps": {
+     "age_hours": 3.0,
+     "carried": false,
+     "fields": [
+      "fred_macro_latest_vintage.IOER",
+      "fred_macro_latest_vintage.IORB",
+      "nyfed_sofr.SOFR"
+     ],
+     "imputed": false,
+     "kind": "observed",
+     "latest_public": true,
+     "read_date": "2026-12-15",
+     "rows_before_scored": 4
+    },
+    "tax_date": {
+     "age_hours": null,
+     "carried": false,
+     "fields": [],
+     "imputed": false,
+     "kind": "calendar",
+     "latest_public": true,
+     "read_date": "2026-12-21",
+     "rows_before_scored": 0
+    },
+    "tbill_13w": {
+     "age_hours": 1.5,
+     "carried": false,
+     "fields": [
+      "treasury_bill_rates.tbill_13w_coupon_equivalent"
+     ],
+     "imputed": false,
+     "kind": "observed",
+     "latest_public": true,
+     "read_date": "2026-12-16",
+     "rows_before_scored": 3
+    },
+    "tbill_4w": {
+     "age_hours": 1.5,
+     "carried": false,
+     "fields": [
+      "treasury_bill_rates.tbill_4w_coupon_equivalent"
+     ],
+     "imputed": false,
+     "kind": "observed",
+     "latest_public": true,
+     "read_date": "2026-12-16",
+     "rows_before_scored": 3
+    },
+    "tga": {
+     "age_hours": 49.5,
+     "carried": true,
+     "fields": [
+      "fred_macro_latest_vintage.WTREGEN"
+     ],
+     "imputed": false,
+     "kind": "observed",
+     "latest_public": true,
+     "read_date": "2026-12-11",
+     "rows_before_scored": 6
+    }
+   },
+   "4": {
+    "days_to_month_end": {
+     "age_hours": null,
+     "carried": false,
+     "fields": [],
+     "imputed": false,
+     "kind": "calendar",
+     "latest_public": true,
+     "read_date": "2026-12-22",
+     "rows_before_scored": 0
+    },
+    "quarter_end": {
+     "age_hours": null,
+     "carried": false,
+     "fields": [],
+     "imputed": false,
+     "kind": "calendar",
+     "latest_public": true,
+     "read_date": "2026-12-22",
+     "rows_before_scored": 0
+    },
+    "reserve_balances": {
+     "age_hours": 49.5,
+     "carried": true,
+     "fields": [
+      "fred_macro_latest_vintage.WRESBAL"
+     ],
+     "imputed": false,
+     "kind": "observed",
+     "latest_public": true,
+     "read_date": "2026-12-11",
+     "rows_before_scored": 7
+    },
+    "sofr_p25": {
+     "age_hours": 3.0,
+     "carried": false,
+     "fields": [
+      "nyfed_sofr.SOFR_p25"
+     ],
+     "imputed": false,
+     "kind": "observed",
+     "latest_public": true,
+     "read_date": "2026-12-15",
+     "rows_before_scored": 5
+    },
+    "sofr_p75": {
+     "age_hours": 3.0,
+     "carried": false,
+     "fields": [
+      "nyfed_sofr.SOFR_p75"
+     ],
+     "imputed": false,
+     "kind": "observed",
+     "latest_public": true,
+     "read_date": "2026-12-15",
+     "rows_before_scored": 5
+    },
+    "sofr_volume": {
+     "age_hours": 3.0,
+     "carried": false,
+     "fields": [
+      "nyfed_sofr.SOFR_volume"
+     ],
+     "imputed": false,
+     "kind": "observed",
+     "latest_public": true,
+     "read_date": "2026-12-15",
+     "rows_before_scored": 5
+    },
+    "spread_bps": {
+     "age_hours": 3.0,
+     "carried": false,
+     "fields": [
+      "fred_macro_latest_vintage.IOER",
+      "fred_macro_latest_vintage.IORB",
+      "nyfed_sofr.SOFR"
+     ],
+     "imputed": false,
+     "kind": "observed",
+     "latest_public": true,
+     "read_date": "2026-12-15",
+     "rows_before_scored": 5
+    },
+    "tax_date": {
+     "age_hours": null,
+     "carried": false,
+     "fields": [],
+     "imputed": false,
+     "kind": "calendar",
+     "latest_public": true,
+     "read_date": "2026-12-22",
+     "rows_before_scored": 0
+    },
+    "tbill_13w": {
+     "age_hours": 1.5,
+     "carried": false,
+     "fields": [
+      "treasury_bill_rates.tbill_13w_coupon_equivalent"
+     ],
+     "imputed": false,
+     "kind": "observed",
+     "latest_public": true,
+     "read_date": "2026-12-16",
+     "rows_before_scored": 4
+    },
+    "tbill_4w": {
+     "age_hours": 1.5,
+     "carried": false,
+     "fields": [
+      "treasury_bill_rates.tbill_4w_coupon_equivalent"
+     ],
+     "imputed": false,
+     "kind": "observed",
+     "latest_public": true,
+     "read_date": "2026-12-16",
+     "rows_before_scored": 4
+    },
+    "tga": {
+     "age_hours": 49.5,
+     "carried": true,
+     "fields": [
+      "fred_macro_latest_vintage.WTREGEN"
+     ],
+     "imputed": false,
+     "kind": "observed",
+     "latest_public": true,
+     "read_date": "2026-12-11",
+     "rows_before_scored": 7
+    }
+   },
+   "5": {
+    "days_to_month_end": {
+     "age_hours": null,
+     "carried": false,
+     "fields": [],
+     "imputed": false,
+     "kind": "calendar",
+     "latest_public": true,
+     "read_date": "2026-12-23",
+     "rows_before_scored": 0
+    },
+    "quarter_end": {
+     "age_hours": null,
+     "carried": false,
+     "fields": [],
+     "imputed": false,
+     "kind": "calendar",
+     "latest_public": true,
+     "read_date": "2026-12-23",
+     "rows_before_scored": 0
+    },
+    "reserve_balances": {
+     "age_hours": 49.5,
+     "carried": true,
+     "fields": [
+      "fred_macro_latest_vintage.WRESBAL"
+     ],
+     "imputed": false,
+     "kind": "observed",
+     "latest_public": true,
+     "read_date": "2026-12-11",
+     "rows_before_scored": 8
+    },
+    "sofr_p25": {
+     "age_hours": 3.0,
+     "carried": false,
+     "fields": [
+      "nyfed_sofr.SOFR_p25"
+     ],
+     "imputed": false,
+     "kind": "observed",
+     "latest_public": true,
+     "read_date": "2026-12-15",
+     "rows_before_scored": 6
+    },
+    "sofr_p75": {
+     "age_hours": 3.0,
+     "carried": false,
+     "fields": [
+      "nyfed_sofr.SOFR_p75"
+     ],
+     "imputed": false,
+     "kind": "observed",
+     "latest_public": true,
+     "read_date": "2026-12-15",
+     "rows_before_scored": 6
+    },
+    "sofr_volume": {
+     "age_hours": 3.0,
+     "carried": false,
+     "fields": [
+      "nyfed_sofr.SOFR_volume"
+     ],
+     "imputed": false,
+     "kind": "observed",
+     "latest_public": true,
+     "read_date": "2026-12-15",
+     "rows_before_scored": 6
+    },
+    "spread_bps": {
+     "age_hours": 3.0,
+     "carried": false,
+     "fields": [
+      "fred_macro_latest_vintage.IOER",
+      "fred_macro_latest_vintage.IORB",
+      "nyfed_sofr.SOFR"
+     ],
+     "imputed": false,
+     "kind": "observed",
+     "latest_public": true,
+     "read_date": "2026-12-15",
+     "rows_before_scored": 6
+    },
+    "tax_date": {
+     "age_hours": null,
+     "carried": false,
+     "fields": [],
+     "imputed": false,
+     "kind": "calendar",
+     "latest_public": true,
+     "read_date": "2026-12-23",
+     "rows_before_scored": 0
+    },
+    "tbill_13w": {
+     "age_hours": 1.5,
+     "carried": false,
+     "fields": [
+      "treasury_bill_rates.tbill_13w_coupon_equivalent"
+     ],
+     "imputed": false,
+     "kind": "observed",
+     "latest_public": true,
+     "read_date": "2026-12-16",
+     "rows_before_scored": 5
+    },
+    "tbill_4w": {
+     "age_hours": 1.5,
+     "carried": false,
+     "fields": [
+      "treasury_bill_rates.tbill_4w_coupon_equivalent"
+     ],
+     "imputed": false,
+     "kind": "observed",
+     "latest_public": true,
+     "read_date": "2026-12-16",
+     "rows_before_scored": 5
+    },
+    "tga": {
+     "age_hours": 49.5,
+     "carried": true,
+     "fields": [
+      "fred_macro_latest_vintage.WTREGEN"
+     ],
+     "imputed": false,
+     "kind": "observed",
+     "latest_public": true,
+     "read_date": "2026-12-11",
+     "rows_before_scored": 8
+    }
+   }
+  },
+  "version": 1
+ },
+ "inputs": {
+  "build_cutoff": "2026-12-17T03:18:19+00:00",
+  "panel_last_date": "2026-12-15",
+  "panel_sha256": "b8c642181f85e68da6c55c0576e1020ac78cbee71fad1e74fad8f6c347cba3ee",
+  "registry_sha256": "676b53a1bee46db1c8b5ba16fb50b48b0504707df6b570f3ee1b24336e15e2fc",
+  "snapshots": [
+   {
+    "retrieved_at": "2026-12-17T03:18:12.759447+00:00",
+    "sha256": "f6ddf41dabebd2e61d612a37fdc00e1d9e0e2cf90c76f564ebb2323a29c91f3c",
+    "source_id": "fred_macro_latest_vintage",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IORB%2CIOER%2CWRESBAL%2CWTREGEN%2CRRPONTSYD%2CDFF%2CRRPONTSYAWARD%2CTREAST%2CWLRRAOL"
+   },
+   {
+    "retrieved_at": "2026-12-17T03:18:00.755340+00:00",
+    "sha256": "1f0e288c537eeb0c27e7eb0d7b33d4c668356f012e59ab8161e7f6b765e1d151",
+    "source_id": "nyfed_sofr",
+    "url": "https://markets.newyorkfed.org/api/rates/secured/sofr/search.json?startDate=2018-04-03&endDate=2026-12-16&type=volume"
+   },
+   {
+    "retrieved_at": "2026-12-17T03:18:00.755340+00:00",
+    "sha256": "973d658028beb11c9fc8bf9d8b805824cc1463289d4d79f0045cc4da7db75ed3",
+    "source_id": "nyfed_sofr",
+    "url": "https://markets.newyorkfed.org/api/rates/secured/sofr/search.json?startDate=2018-04-03&endDate=2026-12-16&type=rate"
+   },
+   {
+    "retrieved_at": "2026-12-17T03:18:19.399431+00:00",
+    "sha256": "694ea1cbbcb78d8a05ee71c247c7f729b35c39804752c254c112f771f27b1057",
+    "source_id": "treasury_auctions",
+    "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/auctions_query?filter=issue_date%3Agte%3A2017-01-03%2Cissue_date%3Alte%3A2027-02-14&page%5Bsize%5D=10000&sort=record_date%2Cissue_date%2Ccusip"
+   },
+   {
+    "retrieved_at": "2026-12-17T03:18:12.764806+00:00",
+    "sha256": "4059b158b989b5bb4d295cc5e3356434bcceba44d89365e368a2aafbf2077859",
+    "source_id": "treasury_bill_rates",
+    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2022/all?type=daily_treasury_bill_rates&field_tdr_date_value=2022&_format=csv"
+   },
+   {
+    "retrieved_at": "2026-12-17T03:18:12.764806+00:00",
+    "sha256": "47cc8985d9474bbdaea37266ac5658f6b1b276d3310c54c7efd70358e80bc37b",
+    "source_id": "treasury_bill_rates",
+    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2024/all?type=daily_treasury_bill_rates&field_tdr_date_value=2024&_format=csv"
+   },
+   {
+    "retrieved_at": "2026-12-17T03:18:12.764806+00:00",
+    "sha256": "6f037e225a3f296613f620404667971df9f202743e70540d9ffbf5c7d30a3a51",
+    "source_id": "treasury_bill_rates",
+    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2018/all?type=daily_treasury_bill_rates&field_tdr_date_value=2018&_format=csv"
+   },
+   {
+    "retrieved_at": "2026-12-17T03:18:12.764806+00:00",
+    "sha256": "aa024dfde7700a971b287d7cc8284fd8c34f4dd6c66cb009cf39f501be33b562",
+    "source_id": "treasury_bill_rates",
+    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2025/all?type=daily_treasury_bill_rates&field_tdr_date_value=2025&_format=csv"
+   },
+   {
+    "retrieved_at": "2026-12-17T03:18:12.764806+00:00",
+    "sha256": "c3d1b3d0025d152131c6a155ac1a185233a95816985c0090231380f2816a4d8e",
+    "source_id": "treasury_bill_rates",
+    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_bill_rates&field_tdr_date_value=2026&_format=csv"
+   },
+   {
+    "retrieved_at": "2026-12-17T03:18:12.764806+00:00",
+    "sha256": "ca4d73d5e9856391c06ef0b3ec252d950019b1a5db97c934d92d9569fc4ba87c",
+    "source_id": "treasury_bill_rates",
+    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2023/all?type=daily_treasury_bill_rates&field_tdr_date_value=2023&_format=csv"
+   },
+   {
+    "retrieved_at": "2026-12-17T03:18:12.764806+00:00",
+    "sha256": "cc29ccb650fe49ce04781e97332cecba11c20e466b053a08d6fb15b6b24dbd20",
+    "source_id": "treasury_bill_rates",
+    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2020/all?type=daily_treasury_bill_rates&field_tdr_date_value=2020&_format=csv"
+   },
+   {
+    "retrieved_at": "2026-12-17T03:18:12.764806+00:00",
+    "sha256": "e45398cf008aeca21679fe1ebcc7d051add07f0819ef62723fe472a1ea00377d",
+    "source_id": "treasury_bill_rates",
+    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2021/all?type=daily_treasury_bill_rates&field_tdr_date_value=2021&_format=csv"
+   },
+   {
+    "retrieved_at": "2026-12-17T03:18:12.764806+00:00",
+    "sha256": "f0396ee6dfaa3a60ce676c593a026f8cfbb9bcd72af7b6aa8450c68a5d3ac98a",
+    "source_id": "treasury_bill_rates",
+    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2019/all?type=daily_treasury_bill_rates&field_tdr_date_value=2019&_format=csv"
+   }
+  ],
+  "splits_sha256": "24cde33374353a83f1f8c61322b9ab91b15e10e70daad21c5ab54a9c7876dc75",
+  "thresholds_sha256": "537dd7bbf9fd52eaa857dcf038e3326b4f00a87a623ea2182349ab29c624e620"
+ },
+ "models": {
+  "pressure_model_v1": {
+   "declaration_sha256": {
+    "1": "2003b59f58f8b2ac986445bb11cfa23ba64d1ec7d21a0fb4706efbd8a96892da",
+    "2": "c62c6d0ccf296946d8dceafb2089ab3829459e0b0738a914141cd74d81470d41",
+    "3": "285a77265d0f3abaae3da8f7428620d31fe54574b77c68d05deb6de71c9a7d12",
+    "4": "5a7e88f9c70cb9a81b73dc26baf9fa62d4095932c30bed8320201954fbc8c1a7",
+    "5": "f85090e5645a958d2af0f73dc4d990acd8e556ed096cfeb9e30a71208fea6f28"
+   },
+   "forecasts": {
+    "1": {
+     "+10bp": 0.056344323603370355,
+     "+5bp": 0.14115286280781167,
+     "leap": 0.13390464868809726
+    },
+    "2": {
+     "+10bp": 0.059238376030679885,
+     "+5bp": 0.14610187264951704,
+     "leap": 0.10073191636127221
+    },
+    "3": {
+     "+10bp": 0.06158891533482424,
+     "+5bp": 0.14457385205807954,
+     "leap": 0.10073191636127221
+    },
+    "4": {
+     "+10bp": 0.06198696543382074,
+     "+5bp": 0.13869105835567413,
+     "leap": 0.10073191636127221
+    },
+    "5": {
+     "+10bp": 0.061796039177944295,
+     "+5bp": 0.13862531244657633,
+     "leap": 0.10073191636127221
+    }
+   },
+   "published": "docs/runs/pressure_model_v1_h{h}.json"
+  }
+ },
+ "packages": {
+  "numpy": "2.4.6",
+  "python": "3.11.16",
+  "scikit-learn": "1.9.1"
+ },
+ "protocol": {
+  "benchmarks": {
+   "b1": {
+    "1": [
+     -4.080000000000091,
+     -1.000000000000023,
+     0.0,
+     1.9999999999999574,
+     2.999999999999936,
+     2.9999999999999805,
+     3.000000000000025,
+     3.999999999999959,
+     4.0000000000000036,
+     4.0000000000000036,
+     4.999999999999982,
+     4.999999999999982,
+     4.999999999999982,
+     4.999999999999982,
+     5.999999999999961,
+     5.999999999999961,
+     6.000000000000005,
+     6.999999999999984,
+     7.000000000000028,
+     8.000000000000007,
+     10.000000000000009,
+     12.00000000000001,
+     15.03999999999997
+    ],
+    "2": [
+     -11.040000000000031,
+     -4.00000000000003,
+     -2.0000000000000107,
+     0.9999999999999787,
+     0.9999999999999787,
+     1.9999999999999574,
+     2.9999999999999805,
+     2.9999999999999805,
+     3.999999999999959,
+     4.0000000000000036,
+     4.999999999999982,
+     4.999999999999982,
+     5.999999999999961,
+     5.999999999999961,
+     6.000000000000005,
+     6.999999999999984,
+     6.999999999999984,
+     8.000000000000007,
+     8.999999999999986,
+     10.000000000000009,
+     12.00000000000001,
+     13.999999999999995,
+     15.999999999999972
+    ],
+    "3": [
+     -12.120000000000012,
+     -5.000000000000053,
+     -2.9999999999999893,
+     -0.9999999999999787,
+     0.9999999999999787,
+     1.9999999999999574,
+     2.0000000000000018,
+     2.9999999999999805,
+     3.999999999999959,
+     4.0000000000000036,
+     4.999999999999982,
+     4.999999999999982,
+     4.999999999999982,
+     5.999999999999961,
+     6.00000000000005,
+     6.999999999999984,
+     7.999999999999918,
+     8.000000000000007,
+     8.999999999999986,
+     11.000000000000032,
+     13.999999999999968,
+     16.000000000000014,
+     19.999999999999932
+    ],
+    "4": [
+     -14.040000000000013,
+     -6.00000000000005,
+     -4.0000000000000036,
+     -1.000000000000023,
+     0.0,
+     1.9999999999999218,
+     2.0000000000000018,
+     2.9999999999999805,
+     3.000000000000025,
+     4.0000000000000036,
+     4.999999999999982,
+     4.999999999999982,
+     4.999999999999982,
+     5.999999999999961,
+     6.99999999999994,
+     6.999999999999984,
+     7.999999999999963,
+     8.999999999999986,
+     9.999999999999964,
+     12.00000000000001,
+     13.999999999999968,
+     16.999999999999993,
+     21.999999999999975
+    ],
+    "5": [
+     -14.000000000000014,
+     -7.000000000000028,
+     -4.999999999999991,
+     -2.0000000000000018,
+     0.0,
+     0.9999999999999787,
+     2.0000000000000018,
+     2.9999999999999805,
+     3.000000000000025,
+     4.0000000000000036,
+     4.0000000000000036,
+     4.999999999999982,
+     5.799999999999977,
+     5.999999999999961,
+     6.00000000000005,
+     6.999999999999984,
+     7.999999999999963,
+     8.999999999999986,
+     10.000000000000009,
+     11.999999999999984,
+     15.0,
+     18.0,
+     23.04000000000006
+    ]
+   },
+   "b2": {
+    "1": [
+     -4.799999999999982,
+     -4.499999999999982,
+     -3.9999999999999813,
+     -2.9999999999999805,
+     -2.499999999999991,
+     -2.0000000000000018,
+     -2.0000000000000018,
+     -2.0000000000000018,
+     -2.0000000000000018,
+     -2.0000000000000018,
+     -1.4999999999999902,
+     -0.9999999999999787,
+     -0.49999999999998934,
+     0.0,
+     2.0000000000000018,
+     4.0000000000000036,
+     4.0000000000000036,
+     4.0000000000000036,
+     4.499999999999993,
+     4.999999999999982,
+     6.000000000000005,
+     6.500000000000017,
+     6.800000000000025
+    ],
+    "2": [
+     -13.760000000000012,
+     -10.000000000000009,
+     -7.3999999999999915,
+     -4.999999999999982,
+     -2.9999999999999805,
+     -2.9999999999999805,
+     -2.9999999999999805,
+     -2.0000000000000018,
+     -2.0000000000000018,
+     -2.0000000000000018,
+     -0.9999999999999787,
+     -0.9999999999999787,
+     -0.9999999999999787,
+     0.0,
+     0.0,
+     0.0,
+     1.000000000000023,
+     1.000000000000023,
+     2.0000000000000018,
+     2.800000000000032,
+     5.000000000000027,
+     6.70000000000001,
+     8.880000000000022
+    ],
+    "3": [
+     -13.760000000000012,
+     -10.000000000000009,
+     -7.3999999999999915,
+     -4.999999999999982,
+     -2.9999999999999805,
+     -2.9999999999999805,
+     -2.9999999999999805,
+     -2.0000000000000018,
+     -2.0000000000000018,
+     -2.0000000000000018,
+     -0.9999999999999787,
+     -0.9999999999999787,
+     -0.9999999999999787,
+     0.0,
+     0.0,
+     0.0,
+     1.000000000000023,
+     1.000000000000023,
+     2.0000000000000018,
+     2.800000000000032,
+     5.000000000000027,
+     6.70000000000001,
+     8.880000000000022
+    ],
+    "4": [
+     -13.760000000000012,
+     -10.000000000000009,
+     -7.3999999999999915,
+     -4.999999999999982,
+     -2.9999999999999805,
+     -2.9999999999999805,
+     -2.9999999999999805,
+     -2.0000000000000018,
+     -2.0000000000000018,
+     -2.0000000000000018,
+     -0.9999999999999787,
+     -0.9999999999999787,
+     -0.9999999999999787,
+     0.0,
+     0.0,
+     0.0,
+     1.000000000000023,
+     1.000000000000023,
+     2.0000000000000018,
+     2.800000000000032,
+     5.000000000000027,
+     6.70000000000001,
+     8.880000000000022
+    ],
+    "5": [
+     -13.760000000000012,
+     -10.000000000000009,
+     -7.3999999999999915,
+     -4.999999999999982,
+     -2.9999999999999805,
+     -2.9999999999999805,
+     -2.9999999999999805,
+     -2.0000000000000018,
+     -2.0000000000000018,
+     -2.0000000000000018,
+     -0.9999999999999787,
+     -0.9999999999999787,
+     -0.9999999999999787,
+     0.0,
+     0.0,
+     0.0,
+     1.000000000000023,
+     1.000000000000023,
+     2.0000000000000018,
+     2.800000000000032,
+     5.000000000000027,
+     6.70000000000001,
+     8.880000000000022
+    ]
+   },
+   "b3": {
+    "on_grid": false,
+    "reason": "the published v1 declaration forecasts five levels; how it is put on the protocol's 23-level grid is not decided",
+    "reference": "distributions.published.quantiles_bps"
+   }
+  },
+  "candidates": {},
+  "grid": [
+   0.01,
+   0.025,
+   0.05,
+   0.1,
+   0.15,
+   0.2,
+   0.25,
+   0.3,
+   0.35,
+   0.4,
+   0.45,
+   0.5,
+   0.55,
+   0.6,
+   0.65,
+   0.7,
+   0.75,
+   0.8,
+   0.85,
+   0.9,
+   0.95,
+   0.975,
+   0.99
+  ],
+  "h7m": null,
+  "version": 1,
+  "written_at": "2026-12-16T22:39:37.762755-05:00"
+ },
+ "record_version": 4,
+ "run": {
+  "durations_seconds": {
+   "build": 7.274,
+   "fetch": 18.688,
+   "fit_forecast_baselines": 24.349,
+   "fit_forecast_distributions": 433.293,
+   "fit_forecast_models": 813.415,
+   "total": 1297.027,
+   "write": 0.008
+  },
+  "finished_at": "2026-12-17T03:39:37.768723+00:00",
+  "started_at": "2026-12-17T03:18:00.247784+00:00",
+  "workflow_run": "https://github.com/eleonorabjornberg/repo-market-model/actions/runs/49966338251"
+ },
+ "targets": [
+  {
+   "anchor_date": "2026-12-15",
+   "anchor_spread_bp": 5,
+   "horizon": 1,
+   "leap_threshold_bp": 3.0,
+   "target_date": "2026-12-17",
+   "train_end": "2026-11-27"
+  },
+  {
+   "anchor_date": "2026-12-15",
+   "anchor_spread_bp": 5,
+   "horizon": 2,
+   "leap_threshold_bp": 4.0,
+   "target_date": "2026-12-18",
+   "train_end": "2026-11-27"
+  },
+  {
+   "anchor_date": "2026-12-15",
+   "anchor_spread_bp": 5,
+   "horizon": 3,
+   "leap_threshold_bp": 4.0,
+   "target_date": "2026-12-21",
+   "train_end": "2026-11-27"
+  },
+  {
+   "anchor_date": "2026-12-15",
+   "anchor_spread_bp": 5,
+   "horizon": 4,
+   "leap_threshold_bp": 4.0,
+   "target_date": "2026-12-22",
+   "train_end": "2026-11-27"
+  },
+  {
+   "anchor_date": "2026-12-15",
+   "anchor_spread_bp": 5,
+   "horizon": 5,
+   "leap_threshold_bp": 4.0,
+   "target_date": "2026-12-23",
+   "train_end": "2026-11-27"
+  }
+ ]
+}
