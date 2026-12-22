@@ -1,0 +1,8 @@
+{
+  "byte_count": 134492,
+  "path": "fred_macro_latest_vintage/20261222T035727Z_11596479186e.zip",
+  "retrieved_at": "2026-12-22T03:57:27.212031+00:00",
+  "sha256": "11596479186e235a973a70a6c43a14bbdd9f5d9786a3123e79799a6f57feb68e",
+  "source_id": "fred_macro_latest_vintage",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IORB%2CIOER%2CWRESBAL%2CWTREGEN%2CRRPONTSYD%2CDFF%2CRRPONTSYAWARD%2CTREAST%2CWLRRAOL"
+}

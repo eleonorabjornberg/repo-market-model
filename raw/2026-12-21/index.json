@@ -1,0 +1,110 @@
+{
+ "day": "2026-12-21",
+ "files": [
+  {
+   "byte_count": 134492,
+   "path": "fred_macro_latest_vintage/20261222T035727Z_11596479186e.zip",
+   "retrieved_at": "2026-12-22T03:57:27.212031+00:00",
+   "sha256": "11596479186e235a973a70a6c43a14bbdd9f5d9786a3123e79799a6f57feb68e",
+   "source_id": "fred_macro_latest_vintage",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IORB%2CIOER%2CWRESBAL%2CWTREGEN%2CRRPONTSYD%2CDFF%2CRRPONTSYAWARD%2CTREAST%2CWLRRAOL"
+  },
+  {
+   "byte_count": 461508,
+   "path": "nyfed_sofr/20261222T035724Z_6e61e1cf6bbe.json",
+   "retrieved_at": "2026-12-22T03:57:24.698008+00:00",
+   "sha256": "6e61e1cf6bbe212196a794e29a66cf1c5fb15df32b78368ed195dc558d280caf",
+   "source_id": "nyfed_sofr",
+   "url": "https://markets.newyorkfed.org/api/rates/secured/sofr/search.json?startDate=2018-04-03&endDate=2026-12-21&type=rate"
+  },
+  {
+   "byte_count": 221182,
+   "path": "nyfed_sofr/20261222T035724Z_ff864ccab3b8.json",
+   "retrieved_at": "2026-12-22T03:57:24.698008+00:00",
+   "sha256": "ff864ccab3b88a426083a9b66965eb9ddc72b7ad5da18eb39616cfcb8029277f",
+   "source_id": "nyfed_sofr",
+   "url": "https://markets.newyorkfed.org/api/rates/secured/sofr/search.json?startDate=2018-04-03&endDate=2026-12-21&type=volume"
+  },
+  {
+   "byte_count": 13111332,
+   "path": "treasury_auctions/20261222T035733Z_75ed15aeeee8.json",
+   "retrieved_at": "2026-12-22T03:57:33.081949+00:00",
+   "sha256": "75ed15aeeee88c0bb3fca07f47e9c1808f53879660d05fc680f1324387a01032",
+   "source_id": "treasury_auctions",
+   "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/auctions_query?filter=issue_date%3Agte%3A2017-01-03%2Cissue_date%3Alte%3A2027-02-19&page%5Bsize%5D=10000&sort=record_date%2Cissue_date%2Ccusip"
+  },
+  {
+   "byte_count": 16411,
+   "path": "treasury_bill_rates/20261222T035727Z_4059b158b989.csv",
+   "retrieved_at": "2026-12-22T03:57:27.217693+00:00",
+   "sha256": "4059b158b989b5bb4d295cc5e3356434bcceba44d89365e368a2aafbf2077859",
+   "source_id": "treasury_bill_rates",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2022/all?type=daily_treasury_bill_rates&field_tdr_date_value=2022&_format=csv"
+  },
+  {
+   "byte_count": 18074,
+   "path": "treasury_bill_rates/20261222T035727Z_47cc8985d947.csv",
+   "retrieved_at": "2026-12-22T03:57:27.217693+00:00",
+   "sha256": "47cc8985d9474bbdaea37266ac5658f6b1b276d3310c54c7efd70358e80bc37b",
+   "source_id": "treasury_bill_rates",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2024/all?type=daily_treasury_bill_rates&field_tdr_date_value=2024&_format=csv"
+  },
+  {
+   "byte_count": 13875,
+   "path": "treasury_bill_rates/20261222T035727Z_6f037e225a3f.csv",
+   "retrieved_at": "2026-12-22T03:57:27.217693+00:00",
+   "sha256": "6f037e225a3f296613f620404667971df9f202743e70540d9ffbf5c7d30a3a51",
+   "source_id": "treasury_bill_rates",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2018/all?type=daily_treasury_bill_rates&field_tdr_date_value=2018&_format=csv"
+  },
+  {
+   "byte_count": 20059,
+   "path": "treasury_bill_rates/20261222T035727Z_70f789f644eb.csv",
+   "retrieved_at": "2026-12-22T03:57:27.217693+00:00",
+   "sha256": "70f789f644ebd7322b9d041b6c2da2d5e2886a7e8fe698d467e9a3f9df657778",
+   "source_id": "treasury_bill_rates",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_bill_rates&field_tdr_date_value=2026&_format=csv"
+  },
+  {
+   "byte_count": 20297,
+   "path": "treasury_bill_rates/20261222T035727Z_aa024dfde770.csv",
+   "retrieved_at": "2026-12-22T03:57:27.217693+00:00",
+   "sha256": "aa024dfde7700a971b287d7cc8284fd8c34f4dd6c66cb009cf39f501be33b562",
+   "source_id": "treasury_bill_rates",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2025/all?type=daily_treasury_bill_rates&field_tdr_date_value=2025&_format=csv"
+  },
+  {
+   "byte_count": 18074,
+   "path": "treasury_bill_rates/20261222T035727Z_ca4d73d5e985.csv",
+   "retrieved_at": "2026-12-22T03:57:27.217693+00:00",
+   "sha256": "ca4d73d5e9856391c06ef0b3ec252d950019b1a5db97c934d92d9569fc4ba87c",
+   "source_id": "treasury_bill_rates",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2023/all?type=daily_treasury_bill_rates&field_tdr_date_value=2023&_format=csv"
+  },
+  {
+   "byte_count": 15589,
+   "path": "treasury_bill_rates/20261222T035727Z_cc29ccb650fe.csv",
+   "retrieved_at": "2026-12-22T03:57:27.217693+00:00",
+   "sha256": "cc29ccb650fe49ce04781e97332cecba11c20e466b053a08d6fb15b6b24dbd20",
+   "source_id": "treasury_bill_rates",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2020/all?type=daily_treasury_bill_rates&field_tdr_date_value=2020&_format=csv"
+  },
+  {
+   "byte_count": 15581,
+   "path": "treasury_bill_rates/20261222T035727Z_e45398cf008a.csv",
+   "retrieved_at": "2026-12-22T03:57:27.217693+00:00",
+   "sha256": "e45398cf008aeca21679fe1ebcc7d051add07f0819ef62723fe472a1ea00377d",
+   "source_id": "treasury_bill_rates",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2021/all?type=daily_treasury_bill_rates&field_tdr_date_value=2021&_format=csv"
+  },
+  {
+   "byte_count": 15520,
+   "path": "treasury_bill_rates/20261222T035727Z_f0396ee6dfaa.csv",
+   "retrieved_at": "2026-12-22T03:57:27.217693+00:00",
+   "sha256": "f0396ee6dfaa3a60ce676c593a026f8cfbb9bcd72af7b6aa8450c68a5d3ac98a",
+   "source_id": "treasury_bill_rates",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2019/all?type=daily_treasury_bill_rates&field_tdr_date_value=2019&_format=csv"
+  }
+ ],
+ "label": null
+}
