@@ -1,0 +1,8 @@
+{
+  "byte_count": 461720,
+  "path": "nyfed_sofr/20261223T032146Z_94d5f37fe71d.json",
+  "retrieved_at": "2026-12-23T03:21:46.131604+00:00",
+  "sha256": "94d5f37fe71da0f83c5d1d3f95b0b75c2c2519975d7b145e3b125d3f80904ac5",
+  "source_id": "nyfed_sofr",
+  "url": "https://markets.newyorkfed.org/api/rates/secured/sofr/search.json?startDate=2018-04-03&endDate=2026-12-22&type=rate"
+}

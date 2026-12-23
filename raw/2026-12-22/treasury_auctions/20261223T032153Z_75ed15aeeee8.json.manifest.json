@@ -1,0 +1,8 @@
+{
+  "byte_count": 13111332,
+  "path": "treasury_auctions/20261223T032153Z_75ed15aeeee8.json",
+  "retrieved_at": "2026-12-23T03:21:53.365183+00:00",
+  "sha256": "75ed15aeeee88c0bb3fca07f47e9c1808f53879660d05fc680f1324387a01032",
+  "source_id": "treasury_auctions",
+  "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/auctions_query?filter=issue_date%3Agte%3A2017-01-03%2Cissue_date%3Alte%3A2027-02-20&page%5Bsize%5D=10000&sort=record_date%2Cissue_date%2Ccusip"
+}
