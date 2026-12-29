@@ -1,0 +1,12 @@
+{
+ "bytes": 20383,
+ "error": null,
+ "et_date": "2026-12-28",
+ "fetched_at": "2026-12-29T02:45:23.650339+00:00",
+ "kind": "catch_up",
+ "latest_date": "2026-12-28",
+ "sha256": "1f54ee81550ff3a69804f4bee2b52a9f9ad6d5bac238770f6178bb0153d4bc80",
+ "source": "treasury_bill_rates",
+ "status": 200,
+ "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_bill_rates&field_tdr_date_value=2026&_format=csv"
+}
