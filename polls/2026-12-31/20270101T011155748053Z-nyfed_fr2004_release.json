@@ -1,0 +1,12 @@
+{
+ "bytes": 27438048,
+ "error": null,
+ "et_date": "2026-12-31",
+ "fetched_at": "2027-01-01T01:11:55.748053+00:00",
+ "kind": "catch_up",
+ "latest_date": "2026-12-23",
+ "sha256": "aa12d2bae3bbfe11f8d992bb8b5d0bc39d7aee8219b29defeb58a308d6d9b4f1",
+ "source": "nyfed_fr2004_release",
+ "status": 200,
+ "url": "https://markets.newyorkfed.org/api/pd/get/all/timeseries.csv"
+}
